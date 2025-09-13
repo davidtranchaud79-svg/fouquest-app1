@@ -1,0 +1,15 @@
+{
+  "name": "Fouques't Suite v9.0",
+  "short_name": "Fouques't",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FFF8E7",
+  "theme_color": "#5A0D0D",
+  "icons": [
+    {
+      "src": "assets/logo.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
